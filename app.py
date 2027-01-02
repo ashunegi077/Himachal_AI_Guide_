@@ -176,6 +176,15 @@ elif page == "Explore Destinations":
     details = destinations[place]
 
     st.subheader(f"🏔️ {place}")
+    st.markdown("### 📸 Destination Photo Gallery")
+
+images = destination_galleries.get(place, [])
+
+cols = st.columns(3)
+
+for i, image_url in enumerate(images):
+    with cols[i % 3]:
+        st.image(image_url, use_container_width=True)
 
     st.write("**District:**", details["district"])
 
