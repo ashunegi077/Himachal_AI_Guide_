@@ -17,6 +17,33 @@ try:
     api_key = st.secrets.get("GROQ_API_KEY", api_key)
 except Exception:
     pass
+destination_galleries = {
+    "Shimla": [
+        "https://images.unsplash.com/photo-1597074866923-dc0589150358?w=1000",
+        "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1000",
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000"
+    ],
+    "Jaghori": [
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1000",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000",
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000"
+    ],
+    "Manali": [
+        "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1000",
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1000"
+    ],
+    "Spiti Valley": [
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000",
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1000"
+    ],
+    "Dharamshala": [
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000",
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000",
+        "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1000"
+    ]
+}
 
 # Destination database
 destinations = {
